@@ -1,0 +1,20 @@
+/* Este fichero contiene los estilos generales de la aplicación */
+
+/* TODO - De ejemplo, ir rellenando como queramos*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    font-size: var(--tamano-base);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+h1 {
+    font-size: var(--tamano-titulo);
+}

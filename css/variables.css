@@ -1,0 +1,28 @@
+/* Este fichero contiene las variables de colores y fuentes */
+
+
+/* Importación de fuentes externas */
+@import url('https://googleapis.com');
+
+/*
+TODO - Ejemplo de opciones, decidir cual queremos e incluirlas
+*/
+
+:root {
+    --color-principal: #007bff;
+    --color-secundario: #6c757d;
+    --color-fondo: #f8f9fa;
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+
+    --fuente-principal: 'Poppins', sans-serif;
+    --fuente-titulos: 'Poppins', sans-serif;
+
+    --tamano-base: 16px;
+    --tamano-h1: 2.5rem;
+    --tamano-h2: 2rem;
+    --tamano-parrafo: 1rem;
+
+    --borde-redondeado: 8px;
+    --sombra-suave: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
