@@ -16,5 +16,5 @@ body {
 }
 
 h1 {
-    font-size: var(--tamano-titulo);
+    font-size: var(--fuente-titulos);
 }
