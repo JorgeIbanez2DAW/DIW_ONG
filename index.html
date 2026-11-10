@@ -8,14 +8,193 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title> Inicio - zawadi </title>
-    <link rel="stylesheet" href="estilos.css">
+    <title> Inicio - Zawadi </title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Boostrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
           integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
+<header>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <!-- LOGOTIPO -->
+            <a class="navbar-brand rounded logo" href="#">
+                <img src="images/logotipo.png" alt="Logotipo ONG" height="60">
+            </a>
+
+            <!-- BOTÓN COLABORA -->
+            <button type="button" class="btn btn-colabora ms-auto me-lg-3 ">
+                Colabora
+            </button>
+
+            <!-- BOTÓN HAMBURGUESA (MÓVIL) -->
+            <button class="navbar-toggler ms-2"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENÚ DE NAVEGACIÓN -->
+            <div class="collapse navbar-collapse flex-grow-0" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- INICIO -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inicio</a>
+                    </li>
+
+                    <!-- NOSOTROS -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Nosotros
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    ¿Quiénes somos?
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    ¿Qué hacemos?
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    Productos
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- ACTUALIDAD -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Actualidad
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    Comunicaciones
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    Agenda
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    Galería
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- CONTACTO -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+<main>
+    <section class="container-fluid p-0">
+        <div class="row g-0 min-vh-100">
+
+            <!-- COLLAGE (PC) -->
+            <div class="col-lg-6 d-none d-lg-flex">
+                <div class="row g-3 p-3 w-100">
+
+                    <!-- PRIMERA COLUMNA -->
+                    <div class="col-6 d-flex flex-column gap-3">
+
+                        <img src="images/colaboradores.webp"
+                             alt="Equipo de voluntarias"
+                             class="w-100 flex-fill object-fit-cover">
+
+                        <img src="images/escuela.webp"
+                             alt="Escuela de Kenia"
+                             class="w-100 flex-fill object-fit-cover">
+
+                    </div>
+
+                    <!-- SEGUNDA COLUMNA -->
+                    <div class="col-6 d-flex flex-column gap-3">
+
+                        <img src="images/escuela2.webp"
+                             alt="Alumnos de Kenia"
+                             class="w-100 flex-fill object-fit-cover">
+
+                        <img src="images/escuela3.webp"
+                             alt="Niños de la escuela"
+                             class="w-100 flex-fill object-fit-cover">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- IMAGEN PRINCIPAL Y TEXTO -->
+            <div class="col-12 col-lg-6 hero-principal d-flex align-items-center justify-content-center text-center p-4 p-lg-5">
+                <div class="position-relative ">
+
+                    <h1 class="display-3 fw-bold mb-4">
+                        Tu solidaridad, tu mejor regalo
+                    </h1>
+
+                    <p class="mb-5">
+                        Somos gente comprometida en la lucha por la
+                        igualdad de oportunidades para todas las personas,
+                        independientemente de su origen, sexo, etnia o religión.
+
+                        <br>
+
+                        Nuestro campo de acción se centra tanto en España
+                        como en Kenia.
+                    </p>
+
+                    <a href="#" class="btn btn-outline-light px-4 py-2">
+                        Más información
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
