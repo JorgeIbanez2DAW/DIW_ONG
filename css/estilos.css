@@ -2,5 +2,33 @@
 
 @import url(variables.css);
 @import url(general.css);
+@import url("marquesina.css");
 
-/* Prueba 3gM */
+
+.btn-colabora {
+    background-color: var(--color-secundario) !important;
+    color: var(--color-blanco) !important;
+}
+
+.btn-colabora:hover {
+    opacity: 0.8;
+}
+
+.border-bottom-secundario {
+    border-bottom: 2px solid var(--color-secundario) !important;
+
+}
+
+.hero-principal {
+    background-image:
+            linear-gradient(
+                    color-mix(in srgb, var(--color-secundario) 65%, transparent),
+                    color-mix(in srgb, var(--color-secundario) 65%, transparent)
+            ),
+            url("../images/fondoHero.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--color-blanco);
+}

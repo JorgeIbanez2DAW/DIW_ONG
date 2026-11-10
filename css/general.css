@@ -9,12 +9,18 @@
 }
 
 body {
-    font-family: var(--fuente-principal);
+    font-family: var(--fuente-principal), sans-serif;
     font-size: var(--tamano-base);
-    background-color: var(--color-fondo);
+    background-color: var(--color-blanco);
     color: var(--color-texto);
 }
 
 h1 {
     font-size: var(--fuente-titulos);
 }
+
+header {
+    background-color: var(--color-principal);
+}
+
+

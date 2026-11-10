@@ -2,7 +2,7 @@
 
 
 /* Importación de fuentes externas */
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 /*
 TODO - Ejemplo de opciones, decidir cual queremos e incluirlas
@@ -11,7 +11,7 @@ TODO - Ejemplo de opciones, decidir cual queremos e incluirlas
 :root {
     --color-principal: #fa9cae;
     --color-secundario: #ad6c78;
-    --color-fondo: #5c393f;
+    --color-terciario: #5c393f;
     --color-texto: #333333;
     --color-blanco: #ffffff;
 
