@@ -1,0 +1,78 @@
+/* Estilos propios de la página de contacto */
+
+.hero-contacto {
+    min-height: 40vh;
+}
+
+.texto-hero-contacto {
+    max-width: 640px;
+}
+
+/* Tarjeta con los datos de contacto */
+.tarjeta-contacto {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    border-radius: var(--borde-redondeado);
+    box-shadow: var(--sombra-suave);
+}
+
+.lista-contacto a,
+.redes-contacto a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.lista-contacto a:hover {
+    text-decoration: underline;
+}
+
+.redes-contacto a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+    border: 1px solid var(--color-blanco);
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.redes-contacto a:hover,
+.redes-contacto a:focus-visible {
+    background-color: var(--color-blanco);
+    color: var(--color-secundario);
+}
+
+/* Formulario */
+.formulario-contacto {
+    background-color: var(--color-blanco);
+    border: 2px solid var(--color-principal);
+    border-radius: var(--borde-redondeado);
+    box-shadow: var(--sombra-suave);
+}
+
+.formulario-contacto h2 {
+    color: var(--color-terciario);
+}
+
+.formulario-contacto a {
+    color: var(--color-secundario);
+}
+
+.formulario-contacto .form-control:focus,
+.formulario-contacto .form-select:focus {
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--color-secundario) 25%, transparent);
+}
+
+.formulario-contacto .form-check-input:checked {
+    background-color: var(--color-secundario);
+    border-color: var(--color-secundario);
+}
+
+.formulario-contacto .form-check-input:focus {
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--color-secundario) 25%, transparent);
+}
