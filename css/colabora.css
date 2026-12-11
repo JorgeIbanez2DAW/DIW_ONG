@@ -1,0 +1,83 @@
+/* Este fichero contiene los estilos de la sección Colabora */
+
+.seccion-colabora {
+    /* Fondo suave derivado de --color-principal para diferenciar la sección */
+    background-color: color-mix(in srgb, var(--color-principal) 12%, var(--color-blanco));
+    color: var(--color-texto);
+    font-family: var(--fuente-principal), sans-serif;
+}
+
+.seccion-colabora h2 {
+    color: var(--color-terciario);
+    font-family: var(--fuente-titulos), sans-serif;
+    font-size: var(--tamano-h2);
+    font-weight: 700;
+}
+
+.colabora-subtitulo {
+    color: var(--color-texto);
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Tarjetas de vías de colaboración */
+.colabora-card {
+    background-color: var(--color-blanco);
+    border: 1px solid color-mix(in srgb, var(--color-secundario) 25%, transparent);
+    border-radius: var(--borde-redondeado);
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.colabora-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-secundario);
+    box-shadow: 0 10px 20px rgba(92, 57, 63, 0.14);
+}
+
+/* Círculo del icono superior */
+.colabora-icono {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background-color: color-mix(in srgb, var(--color-principal) 25%, var(--color-blanco));
+    color: var(--color-terciario);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.85rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.colabora-card:hover .colabora-icono {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.colabora-card h3 {
+    color: var(--color-terciario);
+    font-family: var(--fuente-titulos), sans-serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+
+.colabora-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--color-texto);
+}
+
+/* Botón secundario alternativo (para tarjetas destacadas o secundarias) */
+.btn-colabora-outline {
+    border: 2px solid var(--color-secundario);
+    color: var(--color-secundario);
+    background-color: transparent;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-colabora-outline:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
